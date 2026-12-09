@@ -1,0 +1,16 @@
+PROJECT_NAME           = "X si 0 (Tic-Tac-Toe)"
+PROJECT_BRIEF          = "Joc de consola in C++17, cu doua moduri de joc si rezultate salvate in SQLite"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = . tests
+FILE_PATTERNS          = *.hpp *.cpp *.md
+RECURSIVE              = NO
+EXCLUDE                = docs
+USE_MDFILE_AS_MAINPAGE = README.md
+EXTRACT_ALL            = NO
+EXTRACT_PRIVATE        = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = NO
+WARN_IF_UNDOCUMENTED   = YES
+WARN_NO_PARAMDOC       = YES
+QUIET                  = YES
